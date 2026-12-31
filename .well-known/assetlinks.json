@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "br.com.partiumercado.app",
+    "sha256_cert_fingerprints": ["C9:C2:E6:4D:65:E0:CA:3B:BE:6E:BE:00:BD:AE:EF:0F:AA:32:A6:E3:E1:75:05:A3:B3:BF:05:DB:AE:49:E8:50"]
+  }
+}]
